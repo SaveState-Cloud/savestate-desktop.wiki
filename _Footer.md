@@ -1,0 +1,1 @@
+[SaveState](https://savestate.dk) · [Latest release](https://github.com/SaveState-Cloud/savestate-desktop/releases/latest) · [Source](https://github.com/SaveState-Cloud/savestate-desktop) · [Private security report](https://github.com/SaveState-Cloud/savestate-desktop/security/advisories/new)
